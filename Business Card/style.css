@@ -1,0 +1,28 @@
+styles.css
+div{
+    font-family: Arial;
+    color: rgb(255, 255, 255);
+}
+body{
+    background-color: rgb(151, 196, 223);
+    margin: 0px auto;
+    padding: 40px;
+    max-width: 550px;
+}
+.card-box {
+    background-color: rgba(247, 247, 247, 0.849);
+    padding: 20px 3px 20px 3px;
+    font-family: sans-Serif;
+    margin: 2px 2px 1px 2px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    border-radius: 10px;
+    font-weight: 600;
+    box-shadow: 0 10px 5px grey;
+}
+.card-box:hover {
+    background-color: rgb(100, 92, 92);
+    transform: scale(1.1);
+    color: rgb(209, 208, 208);
+    font-family: Courier ;
+}
